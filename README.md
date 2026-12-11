@@ -2,7 +2,7 @@
 
 ### Senior Backend Engineer
 
-Soy un Ingeniero de Software y estudiante de una Maestria de IA especializado en Sistemas Autonomos Criticos, soy un apasionado por la ciencia y la investigación. Actualmente estoy llevando a cabo mi transición de SR Software Engineer a Research Scientist en el ámbito de la IA.
+Soy un Ingeniero de Software y estudiante de una Maestria de IA especializado en Sistemas Autonomos Criticos, soy un apasionado por la ciencia y la investigación. Actualmente estoy llevando a cabo mi transición de SR Software Engineer a Research Scientist en el ámbito de la IA y Robotica autonoma.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/isaiasyafar/" target="_blank">
